@@ -1,0 +1,16 @@
+name: HuntersGame
+version: 1.0
+api-version: "1.21"
+main: com.fomakink.huntersgame.HuntersGame
+author: Fomakink
+description: Мини-игра Охотники и Выжившие
+
+commands:
+  hunters:
+    description: Управление мини-игрой
+    usage: /hunters <setup|stop|choose>
+
+permissions:
+  hunters.admin:
+    description: Доступ к админ-командам
+    default: op
